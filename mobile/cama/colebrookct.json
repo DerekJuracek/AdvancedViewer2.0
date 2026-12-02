@@ -22,7 +22,7 @@
   "customWelcomeMessage": "We want something different.",
   "DetailLinks": ["links", "ids", "vals", "sales"],
   "DetailLinksToInclude": ["links", "ids", "vals", "sales"],
-  "accessorName": "- David M. Dietsch, CCMA II – Assessor <br>    - Catherine C. Norton, CCMA I - Assistant Assessor",
+  "accessorName": "- Catherine C. Norton, CCMA I – Assessor",
   "includePermitLink": "no",
   "permitLink": "http://permitlinkusa-online.com/csp/colebrookct/DocumentLink.PublicDLinkHome.cls",
   "propertyCardPdf": "no",
