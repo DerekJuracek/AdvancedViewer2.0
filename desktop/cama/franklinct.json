@@ -25,7 +25,7 @@
   "DetailLinks": ["links", "ids", "vals", "sales"],
   "DetailLinksToInclude": ["links", "ids", "vals", "sales"],
   "accessorName": "- Melissa Baer, CCMA II – Assessor <br>",
-  "includePermitLink": "no",
+  "includePermitLink": "yes",
   "permitLink": "http://permitlinkusa-online.com/csp/franklinct/DocumentLink.PublicDLinkHome.cls",
   "propertyCardPdf": "no",
   "propertyCard": "https://www.propertyrecordcards.com/PropertyResults.aspx?towncode=053&uniqueid=",
